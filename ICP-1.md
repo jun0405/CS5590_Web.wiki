@@ -13,7 +13,7 @@ In Class Programming (ICP):
 ![2](https://github.com/jun0405/CS5590_Web/blob/master/Documentation/ICP1/2.PNG)
 
 3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository  
-N/A
+Here is the link to all screenshots for this ICP: https://github.com/jun0405/CS5590_Web/tree/master/Documentation/ICP1
 
 4.Create an HTML document named "index.html" and place it in the source folder
 [https://github.com/jun0405/CS5590_Web/blob/master/Source/index.html](index.html)
@@ -22,7 +22,7 @@ N/A
 [https://github.com/jun0405/CS5590_Web/blob/master/README.md](README.md)
 
 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
-
+Here is the link: https://github.com/jun0405/CS5590_Web/wiki/ICP-1
 
 7.Fork any existing repository (Ex: https://github.com/angular/angular)
 ![3](https://github.com/jun0405/CS5590_Web/blob/master/Documentation/ICP1/3.PNG)
