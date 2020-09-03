@@ -9,7 +9,7 @@ In Class Programming (ICP):
 1. Show that you have WebStorm installed on your machine
 
 Here is the start screen of WebStorm I installed locally:
-![1](https://github.com/jun0405/CS5590_Web/tree/master/ICP1/Documentation/1.PNG)
+![1](https://github.com/jun0405/CS5590_Web/blob/master/ICP1/Documentation/1.PNG)
 
 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
 
