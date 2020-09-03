@@ -14,7 +14,7 @@ Here is the start screen of WebStorm I installed locally:
 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub
 
 Here is the screenshot for this new repo:
-![2](https://github.com/jun0405/CS5590_Web/tree/master/ICP1/Documentation/2.PNG)
+![2](https://github.com/jun0405/CS5590_Web/blob/master/ICP1/Documentation/2.PNG)
 
 3. Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository  
 
@@ -39,20 +39,20 @@ https://github.com/jun0405/CS5590_Web/wiki/ICP-1
 7. Fork any existing repository (Ex: https://github.com/angular/angular)
 
 Here is the forked repo:
-![3](https://github.com/jun0405/CS5590_Web/tree/master/ICP1/Documentation/3.PNG)
+![3](https://github.com/jun0405/CS5590_Web/blob/master/ICP1/Documentation/3.PNG)
 
 8. Create a branch for your repo and make a pull request
 
 I created a branch called 'dev':
-![4](https://github.com/jun0405/CS5590_Web/tree/master/ICP1/Documentation/4.PNG)
+![4](https://github.com/jun0405/CS5590_Web/blob/master/ICP1/Documentation/4.PNG)
 
 Here is a sample pull request from 'dev' to 'master':
-![5](https://github.com/jun0405/CS5590_Web/tree/master/ICP1/Documentation/5.PNG)
+![5](https://github.com/jun0405/CS5590_Web/blob/master/ICP1/Documentation/5.PNG)
 
 9. Create an issue and describe your pull request
 
 Here is a sample issue that describe this pull request:
-![6](https://github.com/jun0405/CS5590_Web/tree/master/ICP1/Documentation/6.PNG)
+![6](https://github.com/jun0405/CS5590_Web/blob/master/ICP1/Documentation/6.PNG)
 
 10. Sync both local repositories with the source and documentation folders with the remote repository
 
