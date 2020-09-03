@@ -1,4 +1,4 @@
-# ICP 1
+# ICP 2
 [Source](https://github.com/jun0405/CS5590_Web/tree/master/ICP2/Source)
 
 [Documentation](https://github.com/jun0405/CS5590_Web/tree/master/ICP2/Documentation)
