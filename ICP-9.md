@@ -17,11 +17,14 @@ Understand the starter code given for ordering coffee and make a simple mobile a
 
 ## Screenshots
 Here is the starting page:
-
 ![home](https://github.com/jun0405/CS5590_Web/blob/master/ICP9/documentation/home.PNG)
 
 Here is the summary page after click on 'SUMMARY':
 ![summary](https://github.com/jun0405/CS5590_Web/blob/master/ICP9/documentation/summary.PNG)
+
+When click on 'Home', it will redirect user to the home page:
+![home](https://github.com/jun0405/CS5590_Web/blob/master/ICP9/documentation/home.PNG)
+
 
 Here is the email page after click on 'ORDER':
 ![email](https://github.com/jun0405/CS5590_Web/blob/master/ICP9/documentation/email.PNG)
